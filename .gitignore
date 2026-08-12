@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+
+# OS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
