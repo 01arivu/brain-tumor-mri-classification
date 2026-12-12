@@ -19,3 +19,14 @@ dataset/
 # Temporary files
 *.tmp
 *.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# Temporary and backup files
+*.bak
+*_backup.py
