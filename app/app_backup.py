@@ -229,11 +229,6 @@ st.divider()
 
 st.warning(
     """
-**Important:** This application is a research/educational
-project and is **not a medical diagnostic tool**.
-
-Predictions should not be used to diagnose, treat, or make
-medical decisions about a patient. Always consult a qualified
-medical professional for clinical interpretation of MRI scans.
+**Important:** You should take consultation of experienced doctor as well.
 """
 )
